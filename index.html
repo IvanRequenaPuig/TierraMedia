@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tierra Media · Atlas de las dos sagas</title>
+<meta name="description" content="Atlas interactivo de El Señor de los Anillos y El Hobbit: ciudades, personajes, mapa, cronología, pueblos y objetos legendarios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<script>tailwind={config:{prefix:'tw-',corePlugins:{preflight:false}}}</script>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link href="css/styles.css" rel="stylesheet">
+</head>
+<body data-saga="anillos" data-bs-spy="scroll" data-bs-target="#nav" data-bs-offset="110" tabindex="0">
+<nav id="nav" class="navbar navbar-expand-lg fixed-top">
+  <div class="container-fluid">
+    <button class="brand" id="brand" aria-label="Cambiar de saga"><span id="logo"></span><span class="bt">Tierra Media</span></button>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menú"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="#ciudades">Ciudades</a></li>
+        <li class="nav-item"><a class="nav-link" href="#personajes">Personajes</a></li>
+        <li class="nav-item"><a class="nav-link" href="#mapa">Mapa</a></li>
+        <li class="nav-item"><a class="nav-link" href="#cronologia">Cronología</a></li>
+        <li class="nav-item"><a class="nav-link" href="#pueblos">Pueblos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#objetos">Objetos</a></li>
+      </ul>
+      <div class="switch" role="group" aria-label="Saga">
+        <button data-s="anillos" class="on">El Señor de los Anillos</button>
+        <button data-s="hobbit">El Hobbit</button>
+      </div>
+    </div>
+  </div>
+</nav>
+<main>
+  <section id="ciudades"></section>
+  <div class="sep" aria-hidden="true"><i></i><img src="assets/img/ui/anillo-divisor.png" alt=""><i></i></div>
+  <section id="personajes"></section>
+  <div class="sep" aria-hidden="true"><i></i><img src="assets/img/ui/anillo-divisor.png" alt=""><i></i></div>
+  <section id="mapa"></section>
+  <div class="sep" aria-hidden="true"><i></i><img src="assets/img/ui/anillo-divisor.png" alt=""><i></i></div>
+  <section id="cronologia" class="block"></section>
+  <div class="sep" aria-hidden="true"><i></i><img src="assets/img/ui/anillo-divisor.png" alt=""><i></i></div>
+  <section id="pueblos" class="block"></section>
+  <div class="sep" aria-hidden="true"><i></i><img src="assets/img/ui/anillo-divisor.png" alt=""><i></i></div>
+  <section id="objetos" class="block"></section>
+  <div class="sep" aria-hidden="true"><i></i><img src="assets/img/ui/anillo-divisor.png" alt=""><i></i></div>
+</main>
+<footer id="contacto"></footer>
+<div class="modal fade" id="info" tabindex="-1"><div class="modal-dialog modal-dialog-centered modal-lg"><div class="modal-content"><button class="btn-close btn-close-white x" data-bs-dismiss="modal" aria-label="Cerrar"></button><div id="infoB"></div></div></div></div>
+<div class="modal fade" id="vid" tabindex="-1"><div class="modal-dialog modal-xl modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="vidT"></h5><button class="btn-close btn-close-white" data-bs-dismiss="modal"></button></div><div class="modal-body p-0" id="vidB"></div></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body></html>
